@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- iOS Dark Squircle Tile -->
+    <path
+        android:fillColor="#1C1C1E"
+        android:pathData="M28,4 L80,4 C93.25,4 104,14.75 104,28 L104,80 C104,93.25 93.25,104 80,104 L28,104 C14.75,104 4,93.25 4,80 L4,28 C4,14.75 14.75,4 28,4 Z" />
+
+    <!-- Subtle iOS Glass Hairline Border -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#3A3A3C"
+        android:strokeWidth="1.8"
+        android:pathData="M28,4.9 L80,4.9 C92.76,4.9 103.1,15.24 103.1,28 L103.1,80 C103.1,92.76 92.76,103.1 80,103.1 L28,103.1 C15.24,103.1 4.9,92.76 4.9,80 L4.9,28 C4.9,15.24 15.24,4.9 28,4.9 Z" />
+
+    <!-- Subtle iOS Waveform Backdrop -->
+    <path
+        android:strokeColor="#2C2C2E"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M18,54 L18,54 M24,46 L24,62 M84,46 L84,62 M90,54 L90,54" />
+
+    <!-- iOS Outer White Record Ring -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:pathData="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z" />
+
+    <!-- iOS Vibrant Red Record Circle -->
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M54,30 A24,24 0 1,0 54,78 A24,24 0 1,0 54,30 Z" />
+
+</vector>

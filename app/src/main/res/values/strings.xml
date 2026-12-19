@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voice Memos</string>
+    <string name="widget_name">Voice Memos (1×1)</string>
+    <string name="widget_description">One-tap silent voice recorder widget</string>
+    <string name="cd_start_recording">Start voice recording</string>
+    <string name="cd_stop_recording">Stop voice recording</string>
+</resources>

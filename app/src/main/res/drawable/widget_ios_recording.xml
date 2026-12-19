@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- iOS Active Recording Dark-Crimson Squircle -->
+    <path
+        android:fillColor="#2C1214"
+        android:pathData="M28,4 L80,4 C93.25,4 104,14.75 104,28 L104,80 C104,93.25 93.25,104 80,104 L28,104 C14.75,104 4,93.25 4,80 L4,28 C4,14.75 14.75,4 28,4 Z" />
+
+    <!-- Active iOS Red Accent Border -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FF3B30"
+        android:strokeWidth="2.5"
+        android:pathData="M28,5.25 L80,5.25 C92.56,5.25 102.75,15.44 102.75,28 L102.75,80 C102.75,92.56 92.56,102.75 80,102.75 L28,102.75 C15.44,102.75 5.25,92.56 5.25,80 L5.25,28 C5.25,15.44 15.44,5.25 28,5.25 Z" />
+
+    <!-- Active Subtle Red Waveform Bars -->
+    <path
+        android:strokeColor="#66FF3B30"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M18,48 L18,60 M24,42 L24,66 M84,42 L84,66 M90,48 L90,60" />
+
+    <!-- iOS Outer White Ring -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3.5"
+        android:pathData="M54,24 A30,30 0 1,0 54,84 A30,30 0 1,0 54,24 Z" />
+
+    <!-- iOS Rounded Red Stop Square -->
+    <path
+        android:fillColor="#FF3B30"
+        android:pathData="M44,39 L64,39 C66.76,39 69,41.24 69,44 L69,64 C69,66.76 66.76,69 64,69 L44,69 C41.24,69 39,66.76 39,64 L39,44 C39,41.24 41.24,39 44,39 Z" />
+
+</vector>
